@@ -1,0 +1,206 @@
+<resources>
+    <string name="channel_name">顯示媒體控制項</string>
+    <string name="channel_description">用於顯示媒體控制項的通知頻道。</string>
+    <string name="button_pause">暫停</string>
+    <string name="button_play">播放</string>
+    <string name="button_replay">重新播放</string>
+    <string name="button_backward">倒退</string>
+    <string name="button_forward">快轉</string>
+    <string name="button_bookmark">書籤</string>
+    <string name="button_previous_track">上一首曲目</string>
+    <string name="button_next_track">下一首曲目</string>
+    <string name="button_decrease">減少</string>
+    <string name="button_increase">增加</string>
+    <string name="button_reset_playback_speed">重設播放速度</string>
+    <plurals name="skip_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+
+    <!-- Toast messages -->
+    <string name="no_albums">這裡有點空。先將一個資料夾加入媒體庫吧。</string>
+    <string name="no_directories">尚未加入任何資料夾。</string>
+    <string name="no_audio_files">在此專輯中找不到音訊檔案。</string>
+    <string name="play_error">所選的音訊檔案無法播放。該檔案可能已不存在。</string>
+    <string name="permission_denied">未授予必要的權限。正在結束 AudioAnchor。</string>
+    <string name="video_permission_rationale_title">為什麼 AudioAnchor 需要存取影片？</string>
+    <string name="video_permission_rationale_message">有些音訊檔案（例如 .webm、.mkv 或 .3gp 檔案）即使只包含音訊，也會被 Android 歸類為影片。沒有這項權限，Android 會完全對 AudioAnchor 隱藏這些檔案，因此它們不會出現在您的媒體庫中。AudioAnchor 不會存取您真正的影片檔案。</string>
+    <string name="time_format_error">請以 hh:mm:ss 格式輸入有效的時間。</string>
+    <string name="import_success">匯入成功 :)</string>
+    <string name="import_fail">發生錯誤。匯入失敗。</string>
+    <string name="export_success">已匯出資料庫</string>
+    <string name="export_fail">發生錯誤。匯出失敗。</string>
+    <string name="synchronize_success">已同步媒體庫。</string>
+    <string name="audio_file_error">音訊檔案「%s」有問題。</string>
+    <string name="empty_title_error">請為書籤輸入標題。</string>
+    <string name="jumped_to_bookmark">已跳至書籤「%s」（%s）。</string>
+    <string name="bookmark_deleted">已刪除書籤。</string>
+    <string name="bookmark_added_toast">已新增書籤「%s」（%s）。</string>
+    <plurals name="tracks_deleted">
+        <item quantity="other">已刪除 %d 首曲目。</item>
+    </plurals>
+    <plurals name="tracks_removed_from_db">
+        <item quantity="other">已從媒體庫移除 %d 首曲目。</item>
+    </plurals>
+    <plurals name="quant_albums">
+        <item quantity="other">%d 張專輯</item>
+    </plurals>
+    <plurals name="quant_tracks">
+        <item quantity="other">%d 首曲目</item>
+    </plurals>
+    <!-- First %s = "x albums" (quant_albums), second %s = "x tracks" (quant_tracks) -->
+    <string name="album_and_tracks_deleted">已刪除 %s 和 %s。</string>
+    <plurals name="albums_removed_from_db">
+        <item quantity="other">已從媒體庫移除 %d 張專輯。</item>
+    </plurals>
+    <plurals name="directories_removed_from_db">
+        <item quantity="other">已從媒體庫移除 %d 個資料夾。</item>
+    </plurals>
+    <string name="cannot_mark_as_not_started">無法將目前播放的曲目標記為未開始。</string>
+    <string name="cannot_mark_as_completed">無法將目前播放的曲目標記為已完成。</string>
+    <string name="path">路徑：%s</string>
+    <string name="directory_exists">所選資料夾已存在於媒體庫中：%s。</string>
+    <string name="parent_directory_exists">您無法加入已存在於媒體庫中的資料夾的子資料夾：\n%s\n%s。</string>
+    <string name="sub_directory_exists">您無法加入已存在於媒體庫中的資料夾的父資料夾：\n%s\n%s。</string>
+    <string name="illegal_speed">目前的檔案無法以 %.1fx 速度播放。請選擇其他值。</string>
+
+
+    <!-- Settings strings -->
+    <string name="settings_autoplay_label">自動播放</string>
+    <string name="settings_autoplay_restart_label">播放上一首／下一首曲目時從頭重新播放</string>
+    <string name="settings_progress_percentage_label">以百分比顯示進度</string>
+    <string name="settings_keep_deleted_label">在媒體庫中保留已刪除檔案的進度</string>
+    <string name="settings_auto_sync_startup_label">啟動時自動同步媒體庫</string>
+    <string name="settings_cover_from_metadata_label">從中繼資料取得封面圖片</string>
+    <string name="settings_sleep_timer_category">睡眠計時器</string>
+    <string name="settings_sleep_fadeout_label">淡出時間</string>
+    <string name="settings_sleep_quick_buttons_label">快速按鈕</string>
+    <string name="settings_sleep_quick_button_add_title">新增快速按鈕</string>
+    <!-- Displayed on each card, e.g. "15 ✕": tapping the card removes it. -->
+    <string name="settings_sleep_quick_button_remove_label">%d ✕</string>
+    <string name="settings_sleep_quick_button_remove_desc">移除 %d 分鐘快速按鈕</string>
+    <string name="settings_sleep_quick_button_add_desc">新增快速按鈕</string>
+    <string name="settings_shake_label">搖晃以重設睡眠計時器</string>
+    <string name="settings_shake_sensitivity_label">搖晃靈敏度</string>
+    <string name="settings_vibrate_shake_reset_label">搖晃重設時震動</string>
+    <string name="settings_continue_until_end_label">繼續播放至目前曲目結束</string>
+    <string name="settings_title_from_metadata_label">從中繼資料取得曲目標題</string>
+    <string name="settings_display_cover_below_track_data_label">在曲目資訊下方顯示封面圖片</string>
+    <string name="settings_dark_label">主題</string>
+    <string name="settings_dark_theme_system_label">跟隨系統主題</string>
+    <string name="settings_dark_theme_false_label">淺色主題</string>
+    <string name="settings_dark_theme_true_label">深色主題</string>
+    <string name="settings_autorewind_label">自動倒退時間</string>
+    <string name="settings_immediate_playback_label">選擇項目後立即開始播放</string>
+    <string name="settings_duck_audio_label">播放受干擾時降低音量</string>
+    <string name="settings_show_hidden_label">顯示隱藏檔案</string>
+    <string name="settings_display_category">顯示</string>
+    <string name="settings_playback_category">播放</string>
+    <string name="settings_bookmarks_category">書籤</string>
+    <string name="settings_miscellaneous_category">其他</string>
+    <string name="settings_sort_order_by_title_label">依標題</string>
+    <string name="settings_sort_order_by_directory_label">依資料夾</string>
+    <string name="settings_sort_order_by_progress_label">依進度</string>
+    <string name="settings_sort_order_by_last_played_label">依上次播放</string>
+    <string name="settings_sort_order_by_date_added_oldest_label">依加入日期（最舊優先）</string>
+    <string name="settings_sort_order_by_date_added_newest_label">依加入日期（最新優先）</string>
+    <string name="pin">釘選</string>
+    <string name="unpin">取消釘選</string>
+    <string name="settings_sort_order_label">專輯排序方式</string>
+    <string name="settings_track_sort_order_label">曲目排序方式</string>
+    <string name="settings_track_sort_order_by_title_label">依標題</string>
+    <string name="settings_track_sort_order_by_date_added_oldest_label">依加入日期（最舊優先）</string>
+    <string name="settings_track_sort_order_by_date_added_newest_label">依加入日期（最新優先）</string>
+    <string name="settings_track_sort_order_by_progress_label">依進度</string>
+    <string name="settings_track_sort_order_by_last_played_label">依上次播放</string>
+    <string name="settings_add_last_play_position_bookmark_label">每次按下播放時，新增並更新上次及上上次播放位置書籤</string>
+    <string name="settings_cover_on_lockscreen_label">在鎖定畫面顯示封面圖片</string>
+    <string name="settings_quick_bookmark_label">點按一次書籤圖示即可新增書籤</string>
+    <string name="settings_skip_intervals_category">跳轉間隔</string>
+    <string name="settings_forward_button_1">快轉按鈕 #1</string>
+    <string name="settings_forward_button_2">快轉按鈕 #2</string>
+    <string name="settings_backward_button_1">倒退按鈕 #1</string>
+    <string name="settings_backward_button_2">倒退按鈕 #2</string>
+    <string name="settings_notification_backward_button">通知倒退按鈕</string>
+    <string name="settings_notification_forward_button">通知快轉按鈕</string>
+    <string name="settings_skip_interval_msg">%s 的跳轉間隔</string>
+    <string name="settings_directory_picker_initial_path_label">資料夾選擇器的初始路徑</string>
+
+
+    <!-- Layout Texts -->
+    <string name="title">標題</string>
+    <string name="album">專輯</string>
+    <string name="choose_directory">新增資料夾</string>
+    <string name="settings">設定</string>
+    <string name="time_completed_percent">已完成 %d%%</string>
+    <string name="sleep_timer">睡眠計時器</string>
+    <string name="go_to">跳至</string>
+    <string name="set_bookmark">設定書籤</string>
+    <string name="edit_bookmark">編輯書籤</string>
+    <string name="about">關於</string>
+    <string name="export_db">匯出資料庫</string>
+    <string name="import_db">匯入資料庫</string>
+    <string name="synchronize">同步</string>
+    <string name="set_bookmark_name">輸入書籤名稱</string>
+    <string name="set_bookmark_at">在以下位置設定書籤</string>
+    <string name="no_bookmarks">此音訊檔案尚未有任何書籤。</string>
+    <string name="bookmarks">書籤</string>
+    <string name="untitled_bookmark">未命名</string>
+    <string name="delete_from_device">從裝置刪除</string>
+    <string name="remove_from_db">從媒體庫移除</string>
+    <string name="remove_from_library">從媒體庫移除</string>
+    <string name="mark_as_not_started">標記為未開始</string>
+    <string name="mark_as_completed">標記為已完成</string>
+    <plurals name="items_selected">
+        <item quantity="other">已選取 %d 個項目</item>
+    </plurals>
+    <string name="mark_all_as_not_started">將所有曲目標記為未開始</string>
+    <string name="mark_all_as_completed">將所有曲目標記為已完成</string>
+    <string name="playback_speed">播放速度</string>
+    <string name="about_contributors">貢獻者名單請見</string>
+    <string name="about_report_bugs">您也可以在該處回報錯誤、親自作出貢獻，或在喜歡這款應用程式時給它一顆星。</string>
+    <string name="about_donations">如果您喜歡這款應用程式並希望捐款，可以透過以下方式捐款</string>
+    <string name="about_donations_thanks">謝謝您 :)</string>
+    <string name="add_sub_dir">新增包含\n音訊檔案的資料夾</string>
+    <string name="add_parent_dir">新增資料夾，\n其子資料夾\n包含音訊檔案</string>
+    <string name="add_directory">您可以選擇一個包含音訊檔案的資料夾，或選擇一個包含多個音訊檔案資料夾的父資料夾。</string>
+
+    <!-- Dialog strings -->
+    <string name="changelog_title">最新消息</string>
+    <string name="dialog_msg_select_dir">選擇</string>
+    <string name="dialog_msg_set_default_dir">設為預設</string>
+    <string name="dialog_msg_sleep_timer">輸入播放器應繼續播放的分鐘數，或點按快速按鈕</string>
+    <string name="dialog_msg_ok">確定</string>
+    <string name="dialog_msg_cancel">取消</string>
+    <string name="dialog_msg_close">關閉</string>
+    <string name="dialog_msg_stop_sleep_timer">停止計時器</string>
+    <string name="dialog_msg_delete">刪除</string>
+    <string name="dialog_msg_goto">輸入您想跳至的時間</string>
+    <plurals name="dialog_msg_delete_album">
+        <item quantity="other">確定要刪除所選資料夾及其內容嗎？</item>
+    </plurals>
+    <plurals name="dialog_msg_remove_album_from_db">
+        <item quantity="other">確定要從媒體庫移除所選專輯及其內容嗎？此操作只會套用於檔案系統中已不存在的檔案。</item>
+    </plurals>
+    <plurals name="dialog_msg_delete_audio">
+        <item quantity="other">確定要刪除所選曲目嗎？</item>
+    </plurals>
+    <plurals name="dialog_msg_remove_audio_from_db">
+        <item quantity="other">確定要從媒體庫移除所選曲目嗎？此操作只會套用於檔案系統中已不存在的檔案。</item>
+    </plurals>
+    <string name="dialog_msg_delete_bookmark">刪除此書籤嗎？</string>
+    <string name="dialog_msg_remove_directory_from_db">確定要從媒體庫移除所選資料夾嗎？這也會從媒體庫移除其專輯、音訊檔案和書籤。</string>
+
+    <string name="bookmark_second_to_last_play_position">&lt;上上次播放位置&gt;</string>
+    <string name="bookmark_last_play_position">&lt;上次播放位置&gt;</string>
+
+
+    <!-- Home screen widgets -->
+    <string name="widget_label_small">AudioAnchor 播放按鈕</string>
+    <string name="widget_label_medium">AudioAnchor 播放器</string>
+    <string name="widget_label_large">具備所有按鈕的 AudioAnchor 播放器</string>
+    <string name="widget_description_small">繼續播放您最近播放的曲目。</string>
+    <string name="widget_description_medium">播放、暫停，以及倒退和快轉跳轉。</string>
+    <string name="widget_description_large">播放、暫停、使用兩組跳轉按鈕倒退和快轉跳轉，以及設定書籤。</string>
+    <string name="widget_nothing_played">尚未播放任何內容</string>
+    <string name="widget_nothing_to_play">尚無可繼續播放的內容。請先在 AudioAnchor 中播放一首曲目。</string>
+</resources>
