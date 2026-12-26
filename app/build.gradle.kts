@@ -8,8 +8,8 @@ android {
         applicationId = "com.prangesoftwaresolutions.audioanchor"
         minSdk = 21
         targetSdk = 35
-        versionCode = 35
-        versionName = "2.7.1"
+        versionCode = 36
+        versionName = "2.7.2"
     }
     buildTypes {
         release {

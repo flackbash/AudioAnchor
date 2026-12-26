@@ -1,0 +1,9 @@
+• The play button now also appears after the app was closed or killed, so you can resume your last unfinished track with a single tap
+
+• Playback now resumes properly after an alarm or other interruption ends
+
+• Fixed the sleep timer sometimes resuming playback shortly after stopping when the screen is locked
+
+• Improved accessibility: buttons now have descriptions for screen readers
+
+• Added Traditional Chinese (Taiwan) translation
